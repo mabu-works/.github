@@ -1,64 +1,66 @@
 # mabu-works
 
-まぶが個人開発する **Web サービス** の組織です。
-すべてのサービスは Vercel で公開していて、ブラウザだけで動きます（登録不要・無料）。
+[English](README.md) | [日本語](README.ja.md)
 
-- 🌐 個人サイト（全サービスまとめ）: [mabu.vercel.app](https://mabu.vercel.app)
-- 💬 まぶ鯖公式サイト: [mabusaba.vercel.app](https://mabusaba.vercel.app)
-- 👤 開発者: [@i-mabu](https://github.com/i-mabu)
-- 🤖 Bot の組織: [@mabu-bots](https://github.com/mabu-bots)
+An organization for **web services** developed personally by Mabu.
+All services are published on Vercel and run in the browser alone (no sign-up, free).
 
-## サービス一覧
+- 🌐 Personal site (all services): [mabu.vercel.app](https://mabu.vercel.app)
+- 💬 Mabu Saba official site: [mabusaba.vercel.app](https://mabusaba.vercel.app)
+- 👤 Developer: [@i-mabu](https://github.com/i-mabu)
+- 🤖 Bot organization: [@mabu-bots](https://github.com/mabu-bots)
 
-### 防災・生活
+## Services
 
-| サービス                                | 内容                                                |
-| --------------------------------------- | --------------------------------------------------- |
-| [bosai](https://bosai.vercel.app)       | 地震・津波・天気の防災情報サイト（ATLAS 連携）      |
-| [densha](https://densha.vercel.app)     | 電車・新幹線の運行情報サイト（全国 8 地域と新幹線） |
-| [sabasute](https://sabasute.vercel.app) | まぶ鯖 Bot 群の稼働状況を公開するページ             |
+### Disaster prevention & daily life
 
-### 画像メーカー・加工
+| Service                                 | Description                                                       |
+| --------------------------------------- | ----------------------------------------------------------------- |
+| [bosai](https://bosai.vercel.app)       | Disaster information site for earthquakes, tsunami, and weather (linked with ATLAS) |
+| [densha](https://densha.vercel.app)     | Train and Shinkansen service status site (8 regions nationwide plus Shinkansen) |
+| [sabasute](https://sabasute.vercel.app) | Page publishing the operating status of the Mabu Saba bots        |
 
-| サービス                                | 内容                                                     |
-| --------------------------------------- | -------------------------------------------------------- |
-| [miaq](https://miaq.vercel.app)         | Make It a Quote Web メーカー（引用画像ジェネレータ）     |
-| [nisetsui](https://nisetsui.vercel.app) | Fake Tweet Web メーカー（X 風の投稿カード画像）          |
-| [mozaya](https://mozaya.vercel.app)     | 画像にモザイク・ぼかしをかけるツール                     |
-| [dokukaki](https://dokukaki.vercel.app) | PDF や画像の上にペンや文字で書き込めるツール             |
-| [iropare](https://iropare.vercel.app)   | 画像から色を抽出したり配色を作ったりできるカラーパレット |
+### Image makers & editing
 
-### ツール・学習
+| Service                                 | Description                                                       |
+| --------------------------------------- | ----------------------------------------------------------------- |
+| [miaq](https://miaq.vercel.app)         | Make It a Quote web maker (quote image generator)                 |
+| [nisetsui](https://nisetsui.vercel.app) | Fake Tweet web maker (X-style post card images)                   |
+| [mozaya](https://mozaya.vercel.app)     | Tool for applying mosaic/blur to images                           |
+| [dokukaki](https://dokukaki.vercel.app) | Tool for writing on PDFs and images with pen and text             |
+| [iropare](https://iropare.vercel.app)   | Color palette for extracting colors from images and building schemes |
 
-| サービス                                | 内容                                                   |
-| --------------------------------------- | ------------------------------------------------------ |
-| [wadaiya](https://wadaiya.vercel.app)   | 話題ガチャ（雑談の話題 109 件）                        |
-| [taipingu](https://taipingu.vercel.app) | 日本語タイピングゲーム（ローマ字入力）                 |
-| [nazoya](https://nazoya.vercel.app)     | 謎解き・暗号メーカー（暗号化ツールと問題カード作成）   |
-| [shuchuya](https://shuchuya.vercel.app) | 集中タイマー（ポモドーロタイマーと集中時間の記録）     |
-| [kakupro](https://kakupro.vercel.app)   | 架空プロフィール生成器（カード画像化対応）             |
-| [qruya](https://qruya.vercel.app)       | URL やテキストから QR コードを作って保存できるツール   |
-| [pasuya](https://pasuya.vercel.app)     | 推測されにくいパスワードを端末の中だけで生成するツール |
-| [sekiya](https://sekiya.vercel.app)     | 座席表に名前をランダムで割り当てる席替えツール         |
-| [wakeya](https://wakeya.vercel.app)     | 参加者リストをグループに自動で振り分けるツール         |
-| [kujiya](https://kujiya.vercel.app)     | 参加者リストから複数人をまとめて抽選できるツール       |
-| [rimoya](https://rimoya.vercel.app)     | 画面共有・リモート操作「リモや」                       |
+### Tools & learning
 
-### 遊び・息抜き
+| Service                                   | Description                                                     |
+| ----------------------------------------- | --------------------------------------------------------------- |
+| [wadaiya](https://wadaiya.vercel.app)     | Topic gacha (109 conversation topics)                           |
+| [taipingu](https://taipingu.vercel.app)   | Japanese typing game (romaji input)                             |
+| [nazoya](https://nazoya.vercel.app)       | Puzzle/cipher maker (encryption tool and question card creation) |
+| [shuchuya](https://shuchuya.vercel.app)   | Focus timer (Pomodoro timer and focus time records)             |
+| [kakupro](https://kakupro.vercel.app)     | Fictional profile generator (card image export)                 |
+| [qruya](https://qruya.vercel.app)         | Tool to create and save QR codes from URLs and text             |
+| [pasuya](https://pasuya.vercel.app)       | Tool that generates hard-to-guess passwords entirely on-device  |
+| [sekiya](https://sekiya.vercel.app)       | Seating tool that randomly assigns names to a seating chart     |
+| [wakeya](https://wakeya.vercel.app)       | Tool that automatically splits a participant list into groups   |
+| [kujiya](https://kujiya.vercel.app)       | Tool to draw multiple winners from a participant list           |
+| [rimoya](https://rimoya.vercel.app)       | Screen sharing / remote control "Rimoya"                        |
 
-| サービス                                  | 内容                                                   |
-| ----------------------------------------- | ------------------------------------------------------ |
-| [amidaya](https://amidaya.vercel.app)     | あみだくじメーカー（結果画像で共有）                   |
-| [ruletto](https://ruletto.vercel.app)     | 汎用ルーレットメーカー（設定 URL 共有対応）            |
-| [otoya](https://otoya.vercel.app)         | 環境音ミキサー（雨・波・風・焚き火・電車・夜の虫）     |
-| [shindanya](https://shindanya.vercel.app) | 診断メーカー（名前で診断、結果カード画像を共有）       |
-| [mikuji](https://mikuji.vercel.app)       | おみくじ（日替わりの運勢と連続訪問の記録）             |
-| [chibigame](https://chibigame.vercel.app) | ミニゲーム詰め合わせ（反射神経・色違い当て・数字記憶） |
+### Play & breaks
 
-## 技術メモ
+| Service                                   | Description                                                     |
+| ----------------------------------------- | --------------------------------------------------------------- |
+| [amidaya](https://amidaya.vercel.app)     | Amidakuji (ghost leg) maker (share as result image)             |
+| [ruletto](https://ruletto.vercel.app)     | General-purpose roulette maker (shareable settings URL)         |
+| [otoya](https://otoya.vercel.app)         | Ambient sound mixer (rain, waves, wind, campfire, train, night insects) |
+| [shindanya](https://shindanya.vercel.app) | Diagnosis maker (diagnose by name, share result card image)     |
+| [mikuji](https://mikuji.vercel.app)       | Omikuji fortune (daily fortune and visit streak records)         |
+| [chibigame](https://chibigame.vercel.app) | Mini-game collection (reflexes, spot-the-different-color, number memory) |
 
-- 静的サイトを中心に、サーバーレス関数（Vercel Functions）を組み合わせた構成
-- 全サービス PWA 対応（ホーム画面に追加して使えます）
-- リポジトリは原則公開しています
-- Web サービス 25 件のソースは [web](https://github.com/mabu-works/web) モノレポの `apps/<名前>` にあります
-- 個人サイトは [mabu](https://github.com/mabu-works/mabu)、まぶ鯖公式サイトは [mabusaba](https://github.com/mabu-works/mabusaba) の個別リポジトリです
+## Technical notes
+
+- Mainly static sites combined with serverless functions (Vercel Functions)
+- All services support PWA (add to home screen to use)
+- Repositories are public in principle
+- The source for the 25 web services is in the [web](https://github.com/mabu-works/web) monorepo under `apps/<name>`
+- The personal site is the separate [mabu](https://github.com/mabu-works/mabu) repository, and the Mabu Saba official site is [mabusaba](https://github.com/mabu-works/mabusaba)
